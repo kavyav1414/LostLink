@@ -2,8 +2,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api/items";
-
+const API = "https://lostlink-hbjz.onrender.com/api/items";
 function App() {
   const [items, setItems] = useState([]);
   const [type, setType] = useState("Lost");
